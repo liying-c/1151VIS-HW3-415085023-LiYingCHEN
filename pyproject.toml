@@ -1,0 +1,9 @@
+[project]
+name = "vis-hw3-anthropic-compute"
+version = "1.0.0"
+description = "1151VIS HW3：計算互動網頁所需的數值（標準函式庫，無外部相依）"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false
